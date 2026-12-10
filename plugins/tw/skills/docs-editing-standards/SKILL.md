@@ -71,6 +71,7 @@ Work down the levels, in order. A level is only worth running once the level abo
 - **One action per step, and where before the action**: "On the **Settings** tab, select **Keys**" ([Google](https://developers.google.com/style/procedures), [Microsoft](https://learn.microsoft.com/en-us/style-guide/procedures-instructions/writing-step-by-step-instructions)).
 - Present tense for how the product behaves: "returns", not "will return".
 - Fix unclear pronouns — "it", "this", "that" pointing at a whole preceding paragraph.
+- **Cold read.** Read every paragraph as a reader who has never seen the code, the product or the build. Flag any name from the code or the product the page hasn't explained yet, any sentence doing two jobs, and any instruction that interrupts an explanation, and rewrite each one. The writer knows what every name means, so this is the miss a writer's own read doesn't catch.
 - Cut the minimisers that make a struggling reader feel stupid — "simply", "just", "easy", "obviously" — and the filler that adds nothing — "basically", "essentially", "note that", "it's worth mentioning".
 - Convert passive to active unless the actor is genuinely unknown; turn nominalizations back into verbs ("perform a validation" → "validate"); replace vague quantities with real ones, or say why you can't.
 
@@ -100,6 +101,7 @@ For a fast review, or a short document that doesn't need all five levels. The in
 - **Sentence level** — one idea per sentence, at most three conjunctions, over 25 words split or listed, important information front-loaded, varied lengths.
 - **Paragraph level** — one topic each, a strong opening sentence, no more than 5 sentences ([GOV.UK](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-language/)), and white space between them.
 - **Run the tools first** — a prose linter such as [Vale](https://vale.sh) with the project's style package (or the Google or Microsoft package where it has none), and a readability checker (Hemingway, Word's readability statistics). They catch the mechanical misses so the manual passes go to judgement; a score points at a sentence, it doesn't decide it.
+- **Cold read** — every name from the code or product explained before it's used, one job per sentence, no instruction in the middle of an explanation.
 - **Document level** — can a reader who skims only the headings tell what the page covers and find their section?
 
 ## The AI-tell pass
