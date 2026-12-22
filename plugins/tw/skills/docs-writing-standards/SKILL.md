@@ -81,7 +81,7 @@ Read the answers from the request and the guide first; ask only what's missing. 
 
 ## Keeping it true
 
-- **Living writing is fixed in the same change** that makes it wrong; a dated piece — an article, a sent issue — is corrected with a visible, dated note, never silently. One home per fact within a docs set or series; a standalone piece restates what its reader needs. The checks are in [house-voice.md](references/house-voice.md#keeping-it-true).
+- **Living writing is fixed in the same change** that makes it wrong; a dated piece — an article, a sent issue — is corrected with a visible, dated note, never silently. One home per fact within a docs set or series; a standalone piece restates what its reader needs. Write each fact so the next product change doesn't make it false: no counts of growing sets, no lists the product already shows, no words that expire. The checks are in [house-voice.md](references/house-voice.md#keeping-it-true).
 
 ## Boundaries
 
