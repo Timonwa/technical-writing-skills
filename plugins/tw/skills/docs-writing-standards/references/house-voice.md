@@ -57,4 +57,11 @@ Word-level swaps (long phrase → short): [plain-english-alternatives.md](plain-
 - [ ] **Current, or corrected in the open.** In living writing — a docs set, a guide kept up to date — fix or remove a wrong section in the same change; a stale document is worse than a missing one. A dated piece — an article, a sent issue — is a record: correct it with a visible, dated note rather than deleting it or rewriting it silently ([SPJ](https://www.spj.org/spj-code-of-ethics/): "Acknowledge mistakes and correct them promptly and prominently").
 - [ ] **One home per fact, within a body of writing.** In a docs set or a series, each fact, rule or explanation lives in one place and the rest link there instead of restating it; copies drift, and a reader who meets two versions can't tell which is current. A standalone article restates what its reader needs and links the source for depth. Inside any piece, say each thing once.
 - [ ] **In living writing, a section that can't be kept current becomes a link** to whatever is the source of truth.
+- [ ] **Written to stay true.** In living writing, state each fact in a form that survives the next change to the product, so the page doesn't need an edit every time:
+  - No counts of things that grow, such as themes, items, commands or steps. Name them, or say "each" or "every".
+  - No hand-kept list of what the product can already list. Point to the command or page that shows it.
+  - No sample output with numbers that change, such as a dependency count. Describe what the output reports instead.
+  - No words that expire, such as "currently", "yet", "new", "soon", "for now" or "below 1.0". State the rule so it holds on both sides of the change: "a breaking change is a major bump, or a minor bump while a package is below 1.0".
+  - Versions and requirements only beside their source of truth, such as the `engines` field, so a change there has one place to follow.
+  - Dates only on records and decisions, where the date is the fact.
 - [ ] **Refresh, don't clobber.** Editing an existing piece preserves the parts that are still right and specific to it — but preserving content is not preserving violations: a section that breaks these rules gets corrected, not kept.

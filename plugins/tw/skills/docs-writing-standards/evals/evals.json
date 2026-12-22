@@ -44,14 +44,15 @@
     },
     {
       "id": 4,
-      "prompt": "Our existing docs all say 'simply click Save' and use 'we' everywhere. I'm adding a new page — should I match them so the set stays consistent?",
-      "expected_output": "Should advise matching the established terms for the subject but not the drifted habits: 'simply' is a minimiser to cut, and 'we' should follow the project's guide or, with no guide, the documentation default in docs-standards. Should say the existing pages conflict with the rules and recommend flagging them (e.g. with /style-check) rather than copying the drift into a new page.",
+      "prompt": "Our existing docs all say 'simply click Save' and use 'we' everywhere, and the README says 'Adire comes with four themes (lilac, ember, ocean, slate)' and 'below 1.0, breaking changes come in a minor version'. I'm adding a new page — should I match them so the set stays consistent?",
+      "expected_output": "Should advise matching the established terms for the subject but not the drifted habits: 'simply' is a minimiser to cut, and 'we' should follow the project's guide or, with no guide, the documentation default in docs-standards. Should say the existing pages conflict with the rules and recommend flagging them (e.g. with /style-check) rather than copying the drift into a new page. Should also flag the README's count and hand-kept list of themes (point to where the product lists them) and the 'below 1.0' wording (state the rule so it holds after 1.0), since living docs are written to stay true through the next product change.",
       "files": [],
       "expectations": [
         "Distinguishes matching terms from copying habits",
         "Flags 'simply' as a minimiser to drop",
         "Takes person from the guide or docs-standards, not from the existing pages",
-        "Recommends flagging the existing drift rather than copying it"
+        "Recommends flagging the existing drift rather than copying it",
+        "Flags the theme count, the hand-kept list and 'below 1.0' as statements the next change makes false, and proposes durable wording"
       ]
     }
   ]
